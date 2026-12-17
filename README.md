@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**3loy-Xomak/3loy-Xomak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Valeriy Zheleznov
 
-Here are some ideas to get you started:
+Software & Embedded Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Interested in software development, electronics, microcontrollers
+and AI-assisted engineering.
+
+---
+
+## Technologies
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+
+## Personal Development
+
+| Project | Description |
+| :--- | :--- |
+| [Arduino Macropad](https://github.com/3loy-Xomak/Macropad_8_buttons_arduino) | Custom 8-button macro keyboard |
+| [Morse Code Trainer](https://github.com/3loy-Xomak/Morze_Learn_arduino) | Arduino-based Morse code learning device |
+
+## AI-Assisted Development
+
+| Project | Description | Status |
+| :--- | :--- | :--- |
+| **AXIOM** | New Eden Support Toolkit for EVE Online | In development |
